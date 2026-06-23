@@ -67,4 +67,4 @@ projeto/
 - pandas, numpy, matplotlib, seaborn, re, datetime, os, json, random
 
 ## Vídeo de demonstração
-[inserir link aqui]
+https://drive.google.com/file/d/1Cxz3--snJ9F3ZyKgqSJ_TOijp8LYuYOB/view?usp=sharing
